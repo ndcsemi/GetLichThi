@@ -11,6 +11,10 @@
     "07c03cafcf042f2cba9a354f64e9810f2c3846c30477717eb1b09cb13acfb073": {
       "checked": "04/12/2026 22:58:13",
       "steps": {
+        "json": {
+          "status": "sending",
+          "time": "2026-12-04T15:58:37.352468+00:00"
+        },
         "notice": {
           "message_id": 42,
           "status": "sent",
