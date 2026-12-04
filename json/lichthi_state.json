@@ -7,7 +7,17 @@
       "url": "https://ktdbcl.actvn.edu.vn/457-ke-hoach-to-chuc-thi-kthp-hoc-ky-1-nam-hoc-2026-2027-dot1-he-ktxh.html"
     }
   },
-  "deliveries": {},
+  "deliveries": {
+    "07c03cafcf042f2cba9a354f64e9810f2c3846c30477717eb1b09cb13acfb073": {
+      "checked": "04/12/2026 23:00:30",
+      "steps": {
+        "notice": {
+          "status": "sending",
+          "time": "2026-12-04T16:00:36.899280+00:00"
+        }
+      }
+    }
+  },
   "initialized": true,
   "known_articles": [
     "300",
