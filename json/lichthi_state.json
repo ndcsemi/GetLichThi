@@ -12,8 +12,9 @@
       "checked": "04/12/2026 22:58:13",
       "steps": {
         "json": {
-          "status": "sending",
-          "time": "2026-12-04T15:58:37.352468+00:00"
+          "message_id": 44,
+          "status": "sent",
+          "time": "2026-12-04T15:58:39.248101+00:00"
         },
         "notice": {
           "message_id": 42,
